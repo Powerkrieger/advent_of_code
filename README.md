@@ -9,3 +9,5 @@ For this year I commited after solving the first part, and commited again after 
 
 # 2024
 during my masterthesis i didnt get around to solving a lot. 
+
+# 2026
